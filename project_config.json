@@ -1,0 +1,22 @@
+{
+  "project": "Local Bus Crowd Prediction System",
+  "description": "ML system for predicting bus passenger crowd levels",
+  "version": "0.1.0",
+  "python_version": "3.8+",
+  "author": "Your Name",
+  "license": "MIT",
+  "ml_frameworks": ["scikit-learn", "TensorFlow/Keras"],
+  "key_modules": [
+    "data_processing",
+    "feature_engineering",
+    "model_training",
+    "prediction",
+    "utils"
+  ],
+  "api_endpoints": [
+    "GET /",
+    "POST /api/predict",
+    "POST /api/batch-predict",
+    "GET /api/health"
+  ]
+}
